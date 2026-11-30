@@ -1,0 +1,12 @@
+spisok = [(1, 2), (2, 1), (3, 3)]
+res = []
+for x in spisok:
+    chislo = x
+    kolvo = x
+    if kolvo <= 0:
+        print("ошибка")
+        break
+    else:
+        for i in range(kolvo):
+            res.append(chislo)
+print(res)
